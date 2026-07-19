@@ -52,4 +52,4 @@ gofmt+ -w .
 - [`plugins`](https://github.com/goonward/plugins) — zero-configuration Zed and
   Visual Studio Code integrations.
 - [`tree-sitter-go`](https://github.com/goonward/tree-sitter-go) — the minimal
-  grammar fork used to highlight Go+ enums and payload fields.
+  grammar fork used to parse Go+ enums, `try` statements, and defer blocks.
