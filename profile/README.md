@@ -18,6 +18,8 @@ Download the current installers from
 
 Linux and macOS install `go+`, `gofmt+`, `gopls+`, and `goimports+` under
 `~/.local`. The Windows MSI installs the same toolchain under `Program Files`.
+Editor archives are published separately under
+[`goonward/plugins` releases](https://github.com/goonward/plugins/releases).
 
 ## Use
 
