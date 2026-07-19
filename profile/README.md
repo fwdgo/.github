@@ -1,28 +1,23 @@
 # Go+
 
-Go+ is an experimental fork of Go that keeps the language recognizable while
-adding a few focused ergonomics:
+Go+ is a focused Go fork that keeps normal Go code and tooling familiar while
+adding:
 
-- Algebraic enums with payloads and a generated `Variant()` method.
-- Exhaustive enum switches.
-- `try` propagation for `error` and comma-ok `bool` results.
-- Deferred closure blocks with `defer { ... }`.
+- Algebraic enums with payload fields and exhaustive switches.
+- `try` propagation for final `error` and comma-ok `bool` results.
+- Block-form `defer { ... }`.
 
 ## Install
 
-On Windows amd64, download and run
-[`goplus-installer-windows-amd64.exe`](https://github.com/fwdgo/goplus/releases).
+Download the current installers from
+[`goonward/releases`](https://github.com/goonward/releases/releases/tag/v0.1.0-alpha.1).
 
-On Linux, build the current development branch:
+- Linux: `goplus-install-linux-amd64`
+- macOS: `goplus-install-darwin-arm64` or `goplus-install-darwin-amd64`
+- Windows: `goplus-windows-amd64.msi`
 
-```sh
-git clone --branch feat/algebraic-enums https://github.com/fwdgo/goplus.git
-cd goplus
-./install-goplus.sh
-```
-
-This installs an isolated toolchain as `go+`, `gofmt+`, `gopls+`, and
-`goimports+` without replacing Go.
+Linux and macOS install `go+`, `gofmt+`, `gopls+`, and `goimports+` under
+`~/.local`. The Windows MSI installs the same toolchain under `Program Files`.
 
 ## Use
 
@@ -41,12 +36,20 @@ func start() error {
 }
 ```
 
-Use the fork like the regular Go toolchain:
+Run Go+ like Go:
 
 ```sh
 go+ run .
 gofmt+ -w .
 ```
 
-See [`fwdgo/goplus`](https://github.com/fwdgo/goplus) for complete installation
-and language documentation.
+## Repositories
+
+- [`goplus`](https://github.com/goonward/goplus) — the Go source fork and
+  stacked language changes.
+- [`releases`](https://github.com/goonward/releases) — Linux, macOS, and Windows
+  builds and installers.
+- [`plugins`](https://github.com/goonward/plugins) — zero-configuration Zed and
+  Visual Studio Code integrations.
+- [`tree-sitter-go`](https://github.com/goonward/tree-sitter-go) — the minimal
+  grammar fork used to highlight Go+ enums and payload fields.
