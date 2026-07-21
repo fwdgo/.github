@@ -10,7 +10,7 @@ adding:
 ## Install
 
 Download the current installers from
-[`goonward/releases`](https://github.com/goonward/releases/releases/tag/v0.2.0).
+[`goonward/releases`](https://github.com/goonward/releases/releases/tag/v0.2.1).
 
 - Linux: `goplus-install-linux-amd64`
 - macOS: `goplus-install-darwin-arm64` or `goplus-install-darwin-amd64`
